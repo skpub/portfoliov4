@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import type { SectionId } from "./sections";
+import type { SectionId } from "@/lib/sections";
 
 export function ScrollToSection({ sectionId }: { sectionId: SectionId }) {
 	useEffect(() => {
