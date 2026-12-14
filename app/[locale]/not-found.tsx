@@ -16,7 +16,7 @@ export default function NotFound() {
 				href={localePath(DEFAULT_LOCALE)}
 				className="text-accent text-sm tracking-widest underline underline-offset-4"
 			>
-				Back to top / トップへ
+				Back to home / トップへ
 			</Link>
 		</PageStroke>
 	);
